@@ -1,0 +1,73 @@
+# SaaS Growth Analytics Dashboard
+
+An end-to-end SaaS analytics dashboard analyzing customer lifecycle metrics including acquisition, activation, retention, and revenue growth.
+
+This project simulates realistic SaaS data and demonstrates how analytics teams measure and explain growth drivers in modern tech companies.
+
+---
+
+## Business Problem
+
+SaaS companies need to answer questions like:
+- Are we growing sustainably?
+- Is growth coming from new customers or expansion?
+- Where are users dropping off in the funnel?
+- Which cohorts retain best?
+- Which customers are at highest risk of churn?
+
+This dashboard addresses those questions using industry-standard SaaS metrics.
+
+---
+
+## Key Analyses & Metrics
+
+### Customer & Growth Analytics
+- Signup → activation → paid funnel conversion
+- Customer cohort retention (logo retention)
+- Revenue cohort retention
+- Churn rate analysis
+
+### Revenue Analytics
+- Monthly Recurring Revenue (MRR)
+- MRR trend over time
+- MRR waterfall (new, expansion, contraction, churn)
+- Net Revenue Retention (NRR)
+
+### Predictive Analytics
+- Churn prediction using logistic regression
+- Feature importance for churn risk signals
+
+---
+
+## Dashboard Overview
+
+The Streamlit dashboard includes:
+- Executive KPI summary
+- MRR trends by company
+- Cohort retention heatmaps
+- Funnel analysis by acquisition channel
+- Revenue waterfall and NRR
+- Predictive churn risk indicators
+
+Synthetic data is used to simulate realistic SaaS behavior across multiple company profiles (PLG vs enterprise).
+
+---
+
+## Tech Stack
+
+- Python
+- pandas, numpy
+- Streamlit
+- Plotly
+- scikit-learn
+
+---
+
+## How to Run Locally
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python data_generator.py
+python -m streamlit run dashboard.py
